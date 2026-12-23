@@ -1,0 +1,17 @@
+{
+  "name": "notes-api",
+  "version": "1.0.0",
+  "description": "RESTful Notes API built with Express for Lab 5 Homework 1",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
