@@ -4,8 +4,8 @@ This repository contains both the **Notes API** backend (Homework 1) and the **N
 
 ```text
 Lab05/
-├── api/          # Express REST API (Node.js)
-├── client/       # React frontend (Vite)
+├── homework1/    # Express REST API (Node.js)
+├── homework2/    # React frontend (Vite)
 ├── .gitignore
 └── README.md
 ```
@@ -15,12 +15,12 @@ Lab05/
 - [Node.js](https://nodejs.org/) (v18 or newer recommended)
 - npm
 
-## 1. Run the Backend (`/api`)
+## 1. Run the Backend (`/homework1`)
 
 Open a terminal and run:
 
 ```bash
-cd api
+cd homework1
 npm install
 npm run dev
 ```
@@ -80,16 +80,16 @@ curl -X DELETE http://localhost:3000/api/notes/1 -i
 
 On Windows PowerShell, use `curl.exe` instead of `curl` and escape inner double quotes.
 
-## 2. Run the Frontend (`/client`)
+## 2. Run the Frontend (`/homework2`)
 
 Open a **second terminal** (keep the API running in the first one):
 
 ```bash
-cd client
+cd homework2
 npm install
 ```
 
-Create a `.env` file in `client/` (you can copy `client/.env.example`):
+Create a `.env` file in `homework2/` (you can copy `homework2/.env.example`):
 
 ```env
 VITE_API_URL=http://localhost:3000/api
@@ -103,7 +103,7 @@ npm run dev
 
 Open the URL printed in the terminal (typically `http://localhost:5173`).
 
-> Restart `npm run dev` whenever you edit `client/.env`.
+> Restart `npm run dev` whenever you edit `homework2/.env`.
 
 ### Features
 

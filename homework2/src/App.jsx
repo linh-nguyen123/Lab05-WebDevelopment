@@ -46,7 +46,7 @@ export default function App() {
   const loadNotes = useCallback(
     async ({ signal, initial = false } = {}) => {
       if (!API) {
-        setError('VITE_API_URL is not configured. Add it to client/.env and restart Vite.');
+        setError('VITE_API_URL is not configured. Add it to homework2/.env and restart Vite.');
         setLoading(false);
         return;
       }
